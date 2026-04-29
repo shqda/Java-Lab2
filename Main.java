@@ -1,9 +1,9 @@
 public class Main {
     public static void main(String[] args) {
-        int n = 2; 
-        
-        Matrix a = new Matrix(n);
-        Matrix b = new Matrix(n);
+
+        int matrixSize = 2;
+        Matrix a = new Matrix(matrixSize);
+        Matrix b = new Matrix(matrixSize);
 
         a.setElement(0, 0, 4);
         a.setElement(0, 1, 3);
@@ -30,8 +30,8 @@ public class Main {
         System.out.println("Matrix product (A * B):");
         System.out.println(productResult);
 
-        Matrix c = new Matrix(2);
-        Matrix d = new Matrix(2);
+        Matrix c = new Matrix(matrixSize);
+        Matrix d = new Matrix(matrixSize);
 
 
         c.setElement(0, 0, 1);
@@ -51,11 +51,5 @@ public class Main {
             System.out.printf("Matrix C pow %d:\n", i + 2);
             System.out.println(c);
         }
-
-        System.out.println("Horyzontally flipped C: ");
-        System.out.println(c.doMiracle(0));
-
-        System.out.println("Vertically flipped C: ");
-        System.out.println(c.doMiracle(1));
     }
 }
